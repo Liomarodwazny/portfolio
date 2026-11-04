@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+   <head>
+      <meta charset="UTF-8" />
+      <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+      <title>Portfólio Liomar</title>
+      <!-- Bootstrap CSS -->
+      <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" />
+      <!-- Bootstrap Icons -->
+      <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" />
+   </head>
+   <body class="bg-light">
+
+      <!-- HEADER -->
+      <header class="bg-dark text-white py-4 sticky-top">
+        <div class="container d-flex flex-column flex-md-row align-items-center justify-content-between">
+           <h1 class="h4 mb-0">Liomar Marcelino Odwazny</h1>
+           <nav class="mt-2 mt-md-0">
+              <a href="#sobre" class="text-white me-3 text-decoration-none"><i class="bi bi-person-circle"></i> Sobre</a>
+              <a href="#projetos" class="text-white me-3 text-decoration-none"><i class="bi bi-code-slash"></i> Projetos</a>
+              <a href="#contato" class="text-white text-decoration-none"><i class="bi bi-envelope"></i> Contato</a>
+           </nav>
+        </div>
+      </header>
+
+      <!-- SOBRE MIM -->
+      <section id="sobre" class="container py-5">
+         <div class="row align-items-center">
+            <div class="col-md-4 text-center mb-4 mb-md-0">
+               <img src="fotoLiomar.jpeg" alt="Foto de perfil" class="rounded-circle img-fluid shadow-sm" style="max-width: 200px;" />
+            </div>
+            <div class="col-md-8">
+               <h2>Sobre mim</h2>
+               <p>Olá! Sou estudante de ADS e entusiasta da tecnologia. Gosto diariamente de aprender novas ferramentas e construir soluções criativas, funcionais e eficientes para a web.</p>
+               <p>Minha trajetória é marcada por uma sólida bagagem em educação e infraestrutura de TI, o que me conferiu uma base afiada em resolução de problemas, organização e visão sistêmica. Atualmente, direciono meu foco para o desenvolvimento Front-End, unindo lógica, design e usabilidade através de tecnologias como HTML5, CSS3, JavaScript (ES6+), React e Bootstrap.</p>
+               <p>Além da programação web, trago competências práticas em administração de redes, configuração de servidores Linux (Ubuntu), infraestrutura e bancos de dados (MySQL/MariaDB). Tenho forte interesse em acessibilidade digital e automação de processos, buscando sempre novos desafios para aplicar e aperfeiçoar minhas habilidades técnicas na criação de experiências digitais de qualidade.</p>
+            </div>
+         </div>
+      </section>
+
+      <!-- PROJETOS -->
+      <section id="projetos" class="container py-5 bg-white rounded shadow-sm my-4">
+         <h2 class="mb-4">Projetos</h2>
+         <div class="row">
+            
+            <!-- Projeto 1: Sistema de Gestão da Cantina -->
+            <div class="col-md-6 mb-4">
+               <div class="card h-100 shadow-sm border-0">
+                  <div class="card-body d-flex flex-column">
+                     <h5 class="card-title">Sistema de Gestão da Cantina</h5>
+                     <p class="card-text">
+                        Aplicação desenvolvida em Python para controle de estoque, vendas e fluxo operacional da cantina do Colégio Carrossel, integrada a banco de dados relacional hospedado em servidor Linux.
+                     </p>
+                     <div class="mt-auto pt-3">
+                        <span class="badge bg-secondary me-1">Python</span>
+                        <span class="badge bg-secondary me-1">Tkinter</span>
+                        <span class="badge bg-secondary me-1">MySQL/MariaDB</span>
+                        <span class="badge bg-secondary">Linux Server</span>
+                     </div>
+                  </div>
+               </div>
+            </div>
+
+            <!-- Projeto 2: Sistema de Gestão da Biblioteca -->
+            <div class="col-md-6 mb-4">
+               <div class="card h-100 shadow-sm border-0">
+                  <div class="card-body d-flex flex-column">
+                     <h5 class="card-title">Sistema de Gestão da Biblioteca</h5>
+                     <p class="card-text">
+                        Sistema desenvolvido em Python voltado para o controle de acervo, cadastro de livros, gerenciamento de empréstimos, devoluções e histórico de leitores da biblioteca do Colégio Carrossel, com banco de dados centralizado em servidor Linux.
+                     </p>
+                     <div class="mt-auto pt-3">
+                        <span class="badge bg-secondary me-1">Python</span>
+                        <span class="badge bg-secondary me-1">Tkinter</span>
+                        <span class="badge bg-secondary me-1">MySQL/MariaDB</span>
+                        <span class="badge bg-secondary">Linux Server</span>
+                     </div>
+                  </div>
+               </div>
+            </div>
+
+            <!-- Projeto 3: Redes e Servidor de Arquivos (Conexsul) -->
+            <div class="col-md-6 mb-4">
+               <div class="card h-100 shadow-sm border-0">
+                  <div class="card-body d-flex flex-column">
+                     <h5 class="card-title">Servidor de Arquivos e Multi-WAN</h5>
+                     <p class="card-text"> 
+                        Projeto corporativo na Conexsul estruturado com balanceamento de link duplo (Multi-WAN) via ER605 e implantação de servidor Ubuntu para centralização, compartilhamento seguro e controle de acesso aos arquivos dos setores da empresa.
+                     </p>
+                     <div class="mt-auto pt-3">
+                        <span class="badge bg-secondary me-1">Ubuntu Server</span>
+                        <span class="badge bg-secondary me-1">Samba</span>
+                        <span class="badge bg-secondary me-1">ER605</span>
+                        <span class="badge bg-secondary">Multi-WAN</span>
+                     </div>
+                  </div>
+               </div>
+            </div>
+
+         </div>
+      </section>
+
+      <!-- CONTATO -->
+      <section id="contato" class="container py-5">
+         <h2 class="mb-3">Contato</h2>
+         <div class="row">
+            <div class="col-md-8">
+               <form id="form-contato" action="https://formspree.io/f/xljjznob" method="POST">
+                  <div class="mb-3">
+                     <label for="nome" class="form-label">Nome</label>
+                     <input type="text" class="form-control" id="nome" name="nome" required />
+                  </div>
+                  <div class="mb-3">
+                     <label for="email" class="form-label">E-mail</label>
+                     <input type="email" class="form-control" id="email" name="email" required />
+                  </div>
+                  <div class="mb-3">
+                     <label for="mensagem" class="form-label">Mensagem</label>
+                     <textarea class="form-control" id="mensagem" name="mensagem" rows="3" required></textarea>
+                  </div>
+                  <button type="submit" class="btn btn-primary" id="btn-enviar">Enviar</button>
+               </form>
+            </div>
+         </div>
+      </section>
+
+      <!-- FOOTER -->
+      <footer class="bg-dark text-white text-center py-4">
+         <p class="mb-2"><i class="bi bi-c-circle"></i> 2026 - Liomar Marcelino Odwazny</p>
+         <div>
+            <a href="https://github.com/Liomarodwazny" class="text-white me-3"><i class="bi bi-github"></i></a>
+            <a href="https://www.linkedin.com/in/liomar-marcelino-odwazny-49401598/" class="text-white me-3"><i class="bi bi-linkedin"></i></a>
+            <a href="mailto:odwazny.liomar@gmail.com" class="text-white"><i class="bi bi-envelope"></i></a>
+         </div>
+      </footer>
+
+      <!-- BOTÃO VOLTAR AO TOPO -->
+      <button id="btn-topo" class="btn btn-primary position-fixed bottom-0 end-0 m-4 shadow" style="display: none; z-index: 1000;">
+         <i class="bi bi-arrow-up-short"></i>
+      </button>
+
+      <!-- SCRIPTS -->
+      <script>
+         // Botão voltar ao topo
+         window.addEventListener('scroll', () => {
+            const btn = document.getElementById('btn-topo');
+            btn.style.display = window.scrollY > 300 ? 'block' : 'none';
+         });
+         
+         document.getElementById('btn-topo').addEventListener('click', () => {
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+         });
+
+         // Envio do Formulário via Formspree
+         document.getElementById('form-contato').addEventListener('submit', async function (e) {
+            e.preventDefault(); 
+            
+            const form = e.target;
+            const formData = new FormData(form);
+            const nome = document.getElementById('nome').value;
+            const btnEnviar = document.getElementById('btn-enviar');
+
+            btnEnviar.disabled = true;
+            btnEnviar.textContent = 'Enviando...';
+
+            try {
+               const response = await fetch(form.action, {
+                  method: form.method,
+                  body: formData,
+                  headers: {
+                     'Accept': 'application/json'
+                  }
+               });
+
+               if (response.ok) {
+                  alert(`Obrigado, ${nome}! Sua mensagem foi enviada com sucesso.`);
+                  form.reset(); 
+               } else {
+                  alert('Ocorreu um erro ao enviar a mensagem. Tente novamente.');
+               }
+            } catch (error) {
+               alert('Erro de conexão. Verifique sua internet ou se o arquivo está rodando via servidor local.');
+            } finally {
+               btnEnviar.disabled = false;
+               btnEnviar.textContent = 'Enviar';
+            }
+         });
+      </script>
+
+   </body>
+</html>
